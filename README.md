@@ -2,6 +2,8 @@
 
 Find and label every apple and orange in one photo with **no training data and no pretrained detector**. Classical computer vision only, CPU only.
 
+![fruits.jpg](fruits.jp)
+### got converted to
 ![Result: 3 apples and 5 oranges found and labelled](result.jpg)
 
 **Result:** `{'apple': 3, 'orange': 5}`: all 8 fruits found, including both touching pairs (apple next to orange, orange next to orange).
