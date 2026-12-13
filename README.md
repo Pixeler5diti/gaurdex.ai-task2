@@ -2,7 +2,7 @@
 
 Find and label every apple and orange in one photo with **no training data and no pretrained detector**. Classical computer vision only, CPU only.
 
-![fruits.jpg](fruits.jp)
+![fruits.jpg](fruits.jpg)
 ### got converted to
 ![Result: 3 apples and 5 oranges found and labelled](result.jpg)
 
